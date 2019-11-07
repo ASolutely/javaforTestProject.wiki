@@ -8,3 +8,5 @@ public static void main(String[] args){
 
 }
 ```
+终于知道应该怎么写了,妈的,嘿嘿`StringBuffer`嘿嘿嘿
+[CentOS7中开发环境部署](https://github.com/ASolutely/javaforTestProject/wiki/CentOS7%E4%B8%AD%E5%BC%80%E5%8F%91%E7%8E%AF%E5%A2%83%E9%83%A8%E7%BD%B2)
