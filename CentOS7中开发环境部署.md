@@ -1,5 +1,7 @@
 # CentOS7中开发环境部署
 
+[TOC]
+
 注明:本次安装的系统为centos7最小系统版本
 
 ## 1. 在centos7中安装mysql57
